@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+
+# IDE
+.idea/
+.vscode/
+
+# Generated outputs (regenerate with src/process.py and src/train.py)
+data/processed/*.jsonl
+models/*.pt
+models/vocab.txt
+logs/
+
+# Outputs of the learning scripts in test/
+test/logs/
+test/df.json
