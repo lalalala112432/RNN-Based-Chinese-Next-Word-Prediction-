@@ -62,7 +62,7 @@ def run_predict():
 
     #   3. Model
     model = InputMethodModel(vocab_size = tokenizer.vocab_size).to(device)
-    model.load_state_dict(torch.load(config.MODELS_DIR/'best.pt'))
+    model.load_state_dict(torch.load(config.MODELS_DIR/'best.pt', map_location = device))  # map_location: load the weights onto the current device, so a model saved on GPU can also be loaded on a CPU-only machine
     print('Model loaded successfully')
 
 
